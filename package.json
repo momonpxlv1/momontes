@@ -1,0 +1,14 @@
+{
+  "name": "momontpxl-race-stealer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MOMONPXL RACE STEALER - Minecraft Bedrock 1.26.x fantasy open-world RPG add-on (Phase 1 core)",
+  "scripts": {
+    "test": "node tools/run-tests.mjs",
+    "check": "node tools/check-syntax.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

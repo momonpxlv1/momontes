@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "MOMONPXL RACE STEALER Resources",
+    "description": "Textures, UI and language files for MOMONPXL (Phase 1: pack shell)",
+    "uuid": "a1b2c3d4-1111-4222-8333-444455556666",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 26, 60]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "b2c3d4e5-2222-4333-8444-555566667777",
+      "version": [0, 1, 0]
+    }
+  ]
+}

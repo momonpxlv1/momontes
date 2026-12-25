@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "MOMONPXL RACE STEALER",
+    "description": "Fantasy open-world RPG add-on - Phase 1 core foundation (data, validation, race registry)",
+    "uuid": "3233fc8f-860c-4635-8e86-c770a136a36f",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 26, 60]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "43c6d234-b01d-4c13-81a8-9f2d3d672aaa",
+      "version": [0, 1, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "7308a704-771a-419e-9018-54b17a2f8848",
+      "version": [0, 1, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    }
+  ]
+}

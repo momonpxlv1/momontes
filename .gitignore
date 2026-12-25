@@ -1,0 +1,9 @@
+node_modules/
+.harness/
+*.mcaddon
+*.mcpack
+*.mcworld
+dist/
+build/
+.DS_Store
+Thumbs.db
